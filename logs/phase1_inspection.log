@@ -1,0 +1,445 @@
+00:00.031  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.031  system.path      | Missing 'F:\Blender\portable'
+00:00.031  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='colormanagement'
+00:00.031  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\colormanagement'
+00:00.031  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='colormanagement'
+00:00.031  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\colormanagement'
+00:00.031  system.path      | Get path local: folder='datafiles', subfolder='colormanagement'
+00:00.031  system.path      | Found 'F:\Blender\5.3\datafiles\colormanagement'
+00:00.062  color_management | Using Blender config: "F:\Blender\5.3\datafiles\colormanagement\config.ocio"
+00:00.406  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.406  system.path      | Missing 'F:\Blender\portable'
+00:00.406  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='locale'
+00:00.406  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\locale'
+00:00.406  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='locale'
+00:00.406  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\locale'
+00:00.406  system.path      | Get path local: folder='datafiles', subfolder='locale'
+00:00.406  system.path      | Found 'F:\Blender\5.3\datafiles\locale'
+00:00.406  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.406  system.path      | Missing 'F:\Blender\portable'
+00:00.406  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='locale'
+00:00.406  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\locale'
+00:00.406  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='locale'
+00:00.406  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\locale'
+00:00.406  system.path      | Get path local: folder='datafiles', subfolder='locale'
+00:00.406  system.path      | Found 'F:\Blender\5.3\datafiles\locale'
+00:00.406  translation      | Locale en_US used for translation
+00:00.406  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.406  system.path      | Missing 'F:\Blender\portable'
+00:00.406  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='studiolights\studio\'
+00:00.406  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\studiolights\studio\'
+00:00.406  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.406  system.path      | Missing 'F:\Blender\portable'
+00:00.406  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='studiolights\world\'
+00:00.406  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\studiolights\world\'
+00:00.406  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.406  system.path      | Missing 'F:\Blender\portable'
+00:00.406  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='studiolights\matcap\'
+00:00.406  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\studiolights\matcap\'
+00:00.406  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='studiolights\studio\'
+00:00.406  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\studiolights\studio\'
+00:00.406  system.path      | Get path local: folder='datafiles', subfolder='studiolights\studio\'
+00:00.406  system.path      | Found 'F:\Blender\5.3\datafiles\studiolights\studio\'
+00:00.421  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='studiolights\world\'
+00:00.421  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\studiolights\world\'
+00:00.421  system.path      | Get path local: folder='datafiles', subfolder='studiolights\world\'
+00:00.421  system.path      | Found 'F:\Blender\5.3\datafiles\studiolights\world\'
+00:00.421  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='studiolights\matcap\'
+00:00.421  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\studiolights\matcap\'
+00:00.421  system.path      | Get path local: folder='datafiles', subfolder='studiolights\matcap\'
+00:00.421  system.path      | Found 'F:\Blender\5.3\datafiles\studiolights\matcap\'
+00:00.437  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.437  system.path      | Missing 'F:\Blender\portable'
+00:00.437  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='colormanagement'
+00:00.437  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\colormanagement'
+00:00.437  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='colormanagement'
+00:00.437  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\colormanagement'
+00:00.437  system.path      | Get path local: folder='datafiles', subfolder='colormanagement'
+00:00.437  system.path      | Found 'F:\Blender\5.3\datafiles\colormanagement'
+00:00.437  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.437  system.path      | Missing 'F:\Blender\portable'
+00:00.437  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='config', subfolder='(null)'
+00:00.437  system.path      | Found 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\config'
+00:00.453  blend            | Read prefs: "C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\config\userpref.blend"
+00:00.468  blend.readfile   | Processing  (MAIN), 501.16
+00:00.484  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='assets/brushes'
+00:00.484  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\assets/brushes'
+00:00.484  system.path      | Get path local: folder='datafiles', subfolder='assets/brushes'
+00:00.484  system.path      | Found 'F:\Blender\5.3\datafiles\assets/brushes'
+00:00.484  object.layer     | Old LayerCollection for GRCollection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Old LayerCollection for GRScene Collection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Found same existing LayerCollection for GRCollection as child of GRScene Collection
+00:00.484  object.layer     | Old LayerCollection for GRCollection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Old LayerCollection for GRScene Collection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Found same existing LayerCollection for GRCollection as child of GRScene Collection
+00:00.484  object.layer     | No available LayerCollection for GROVERRIDE_RESYNC_LEFTOVERS as child of GRScene Collection, creating a new one
+00:00.484  object.layer     | Old LayerCollection for GRCollection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Old LayerCollection for GROVERRIDE_RESYNC_LEFTOVERS is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Old LayerCollection for GRScene Collection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Found same existing LayerCollection for GRCollection as child of GRScene Collection
+00:00.484  object.layer     | Found same existing LayerCollection for GROVERRIDE_RESYNC_LEFTOVERS as child of GRScene Collection
+00:00.484  object.layer     | Old LayerCollection for GRCollection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Old LayerCollection for <NONE> is...
+                            | 	usable: 0
+                            | 	valid parent: 0
+                            | 	valid child: 0
+                            | 	used: 0
+                            | 
+00:00.484  object.layer     | Old LayerCollection for GRScene Collection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:00.484  object.layer     | Found same existing LayerCollection for GRCollection as child of GRScene Collection
+00:00.484  object.layer     | Freeing unused LayerCollection for <Deleted Collection>
+00:00.484  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.484  system.path      | Missing 'F:\Blender\portable'
+00:00.484  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.484  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.484  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.484  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.484  system.path      | Get path local: folder='datafiles', subfolder='fonts'
+00:00.484  system.path      | Found 'F:\Blender\5.3\datafiles\fonts'
+00:00.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.500  system.path      | Missing 'F:\Blender\portable'
+00:00.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.500  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.500  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.500  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.500  system.path      | Get path local: folder='datafiles', subfolder='fonts'
+00:00.500  system.path      | Found 'F:\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.515  system.path      | Missing 'F:\Blender\portable'
+00:00.515  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path local: folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Found 'F:\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.515  system.path      | Missing 'F:\Blender\portable'
+00:00.515  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path local: folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Found 'F:\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.515  system.path      | Missing 'F:\Blender\portable'
+00:00.515  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path local: folder='datafiles', subfolder='fonts'
+00:00.515  system.path      | Found 'F:\Blender\5.3\datafiles\fonts'
+00:00.515  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.515  system.path      | Missing 'F:\Blender\portable'
+00:00.515  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts\'
+00:00.515  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\fonts\'
+00:00.515  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='fonts\'
+00:00.515  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\fonts\'
+00:00.515  system.path      | Get path local: folder='datafiles', subfolder='fonts\'
+00:00.515  system.path      | Found 'F:\Blender\5.3\datafiles\fonts\'
+00:00.531  sound            | Opening audio device name:None
+00:00.531  sound            | Closing audio device
+00:00.531  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.531  system.path      | Missing 'F:\Blender\portable'
+00:00.531  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='locale'
+00:00.531  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\locale'
+00:00.531  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='locale'
+00:00.531  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\locale'
+00:00.531  system.path      | Get path local: folder='datafiles', subfolder='locale'
+00:00.531  system.path      | Found 'F:\Blender\5.3\datafiles\locale'
+00:00.531  translation      | Load messages from "F:\Blender\5.3\datafiles\locale/zh_Hans/LC_MESSAGES/blender.mo"
+00:00.578  translation      | Locale zh_Hans used for translation
+00:00.578  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.578  system.path      | Missing 'F:\Blender\portable'
+00:00.578  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='config', subfolder='(null)'
+00:00.578  system.path      | Found 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\config'
+00:00.593  bpy.interface    | Initializing *without* support for the systems Python environment such as 'PYTHONPATH', *without* support for the user-site directory.
+00:00.593  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='python', subfolder='bin'
+00:00.593  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\python\bin'
+00:00.593  system.path      | Get path local: folder='python', subfolder='bin'
+00:00.593  system.path      | Found 'F:\Blender\5.3\python\bin'
+00:00.593  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='python', subfolder='(null)'
+00:00.593  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\python'
+00:00.593  system.path      | Get path local: folder='python', subfolder='(null)'
+00:00.593  system.path      | Found 'F:\Blender\5.3\python'
+00:00.734  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='scripts', subfolder='modules'
+00:00.734  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\scripts\modules'
+00:00.734  system.path      | Get path local: folder='scripts', subfolder='modules'
+00:00.734  system.path      | Found 'F:\Blender\5.3\scripts\modules'
+00:00.734  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='scripts', subfolder='freestyle'
+00:00.734  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\scripts\freestyle'
+00:00.734  system.path      | Get path local: folder='scripts', subfolder='freestyle'
+00:00.734  system.path      | Found 'F:\Blender\5.3\scripts\freestyle'
+00:00.781  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.781  system.path      | Missing 'F:\Blender\portable'
+00:00.781  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='scripts', subfolder=''
+00:00.781  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\scripts'
+00:00.812  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='scripts', subfolder='(null)'
+00:00.812  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\scripts'
+00:00.812  system.path      | Get path local: folder='scripts', subfolder='(null)'
+00:00.812  system.path      | Found 'F:\Blender\5.3\scripts'
+00:00.812  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:00.812  system.path      | Missing 'F:\Blender\portable'
+00:00.812  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='scripts', subfolder='(null)'
+00:00.812  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\scripts'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='config', subfolder='(null)'
+00:01.250  system.path      | Found 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\config'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='scripts', subfolder='startup\bl_app_templates_user'
+00:01.250  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\startup\bl_app_templates_user'
+00:01.250  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='scripts', subfolder='startup\bl_app_templates_system'
+00:01.250  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\scripts\startup\bl_app_templates_system'
+00:01.250  system.path      | Get path local: folder='scripts', subfolder='startup\bl_app_templates_system'
+00:01.250  system.path      | Found 'F:\Blender\5.3\scripts\startup\bl_app_templates_system'
+00:01.250  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='scripts', subfolder='(null)'
+00:01.250  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\scripts'
+00:01.250  system.path      | Get path local: folder='scripts', subfolder='(null)'
+00:01.250  system.path      | Found 'F:\Blender\5.3\scripts'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='scripts', subfolder='(null)'
+00:01.250  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\scripts'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='config', subfolder=''
+00:01.250  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\config'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder=''
+00:01.250  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.250  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.250  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.250  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.250  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.250  system.path      | Missing 'F:\Blender\portable'
+00:01.250  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.250  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.250  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.250  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\extensions'
+00:01.250  system.path      | Get path local: folder='extensions', subfolder='(null)'
+00:01.250  system.path      | Found 'F:\Blender\5.3\extensions'
+00:01.250  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.250  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\extensions'
+00:01.250  system.path      | Get path local: folder='extensions', subfolder='(null)'
+00:01.250  system.path      | Found 'F:\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Found 'F:\Blender\5.3\extensions'
+00:01.500  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Found 'F:\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Found 'F:\Blender\5.3\extensions'
+00:01.500  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Found 'F:\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.500  system.path      | Missing 'F:\Blender\portable'
+00:01.500  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Found 'F:\Blender\5.3\extensions'
+00:01.500  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\extensions'
+00:01.500  system.path      | Get path local: folder='extensions', subfolder='(null)'
+00:01.500  system.path      | Found 'F:\Blender\5.3\extensions'
+00:01.531  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.531  system.path      | Missing 'F:\Blender\portable'
+00:01.531  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='config', subfolder=''
+00:01.531  system.path      | Using (without test): 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\config'
+00:01.609  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='scripts', subfolder='(null)'
+00:01.609  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\scripts'
+00:01.609  system.path      | Get path local: folder='scripts', subfolder='(null)'
+00:01.609  system.path      | Found 'F:\Blender\5.3\scripts'
+00:01.609  system.path      | Get path local: folder='portable', subfolder='(null)'
+00:01.609  system.path      | Missing 'F:\Blender\portable'
+00:01.609  system.path      | Get path user: 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='colormanagement'
+00:01.609  system.path      | Missing 'C:\Users\asus\AppData\Roaming\Blender Foundation\Blender\5.3\datafiles\colormanagement'
+00:01.609  system.path      | Get path system: 'C:\ProgramData\Blender Foundation\Blender\5.3', folder='datafiles', subfolder='colormanagement'
+00:01.609  system.path      | Missing 'C:\ProgramData\Blender Foundation\Blender\5.3\datafiles\colormanagement'
+00:01.609  system.path      | Get path local: folder='datafiles', subfolder='colormanagement'
+00:01.609  system.path      | Found 'F:\Blender\5.3\datafiles\colormanagement'
+00:01.609  blend            | Read blend: "F:\陈子璇\JHU\JHU上课\26fall\EN601.654(ar)\Assignment5\HW5.blend"
+00:01.625  blend.readfile   | Processing F:\陈子璇\JHU\JHU上课\26fall\EN601.654(ar)\Assignment5\HW5.blend (MAIN), 503.31
+00:01.625  object.layer     | Old LayerCollection for GRCollection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Old LayerCollection for GRScene Collection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Found same existing LayerCollection for GRCollection as child of GRScene Collection
+00:01.625  object.layer     | Old LayerCollection for GRCollection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Old LayerCollection for GRScene Collection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Found same existing LayerCollection for GRCollection as child of GRScene Collection
+00:01.625  object.layer     | No available LayerCollection for GROVERRIDE_RESYNC_LEFTOVERS as child of GRScene Collection, creating a new one
+00:01.625  object.layer     | Old LayerCollection for GRCollection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Old LayerCollection for GROVERRIDE_RESYNC_LEFTOVERS is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Old LayerCollection for GRScene Collection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Found same existing LayerCollection for GRCollection as child of GRScene Collection
+00:01.625  object.layer     | Found same existing LayerCollection for GROVERRIDE_RESYNC_LEFTOVERS as child of GRScene Collection
+00:01.625  object.layer     | Old LayerCollection for GRCollection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Old LayerCollection for <NONE> is...
+                            | 	usable: 0
+                            | 	valid parent: 0
+                            | 	valid child: 0
+                            | 	used: 0
+                            | 
+00:01.625  object.layer     | Old LayerCollection for GRScene Collection is...
+                            | 	usable: 1
+                            | 	valid parent: 1
+                            | 	valid child: 1
+                            | 	used: 1
+                            | 
+00:01.625  object.layer     | Found same existing LayerCollection for GRCollection as child of GRScene Collection
+00:01.625  object.layer     | Freeing unused LayerCollection for <Deleted Collection>
+00:01.625  blend            | Blender file read in 0m0.02s
+00:01.625  blend            |  * Loading libraries: 0m0.00s
+00:01.625  blend            |  * Applying overrides: 0m0.00s
+00:01.625  blend            |  * Resyncing overrides: 0m0.00s (0 root overrides), including recursive resyncs: 0m0.00s)
+INSPECTION {"version": "5.3.0", "source": "F:\\\u9648\u5b50\u7487\\JHU\\JHU\u4e0a\u8bfe\\26fall\\EN601.654(ar)\\Assignment5\\HW5.blend", "objects": [{"name": "Arm_L", "type": "MESH", "parent": null, "location": [-0.7799999713897705, 0.0, 1.7300000190734863], "scale": [0.20000000298023224, 0.25, 0.550000011920929], "dimensions": [0.3999997675418854, 0.4999998211860657, 1.100000023841858], "animation": null, "constraints": [], "vertices": 482, "bounds": [[-0.9799997806549072, -0.24999983608722687, 1.1800000667572021], [-0.9799997806549072, -0.24999983608722687, 2.2799999713897705], [-0.9799997806549072, 0.25, 2.2799999713897705], [-0.9799997806549072, 0.25, 1.1800000667572021], [-0.5800000429153442, -0.24999983608722687, 1.1800000667572021], [-0.5800000429153442, -0.24999983608722687, 2.2799999713897705], [-0.5800000429153442, 0.25, 2.2799999713897705], [-0.5800000429153442, 0.25, 1.1800000667572021]], "materials": [{"name": "Armcolor", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.05448029190301895, 0.2345506101846695, 0.9046613574028015, 1.0]}]}], "modifiers": []}, {"name": "Arm_R", "type": "MESH", "parent": null, "location": [0.7799999713897705, 0.0, 1.7300000190734863], "scale": [0.20000000298023224, 0.25, 0.550000011920929], "dimensions": [0.3999997675418854, 0.4999998211860657, 1.100000023841858], "animation": null, "constraints": [], "vertices": 482, "bounds": [[0.5800001621246338, -0.24999983608722687, 1.1800000667572021], [0.5800001621246338, -0.24999983608722687, 2.2799999713897705], [0.5800001621246338, 0.25, 2.2799999713897705], [0.5800001621246338, 0.25, 1.1800000667572021], [0.9799998998641968, -0.24999983608722687, 1.1800000667572021], [0.9799998998641968, -0.24999983608722687, 2.2799999713897705], [0.9799998998641968, 0.25, 2.2799999713897705], [0.9799998998641968, 0.25, 1.1800000667572021]], "materials": [{"name": "Armcolor", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.05448029190301895, 0.2345506101846695, 0.9046613574028015, 1.0]}]}], "modifiers": []}, {"name": "Body", "type": "MESH", "parent": null, "location": [0.0, 0.0, 1.649999976158142], "scale": [0.550000011920929, 0.3199999928474426, 0.6499999761581421], "dimensions": [1.100000023841858, 0.6399999856948853, 1.2999999523162842], "animation": null, "constraints": [], "vertices": 8, "bounds": [[-0.550000011920929, -0.3199999928474426, 1.0], [-0.550000011920929, -0.3199999928474426, 2.299999952316284], [-0.550000011920929, 0.3199999928474426, 2.299999952316284], [-0.550000011920929, 0.3199999928474426, 1.0], [0.550000011920929, -0.3199999928474426, 1.0], [0.550000011920929, -0.3199999928474426, 2.299999952316284], [0.550000011920929, 0.3199999928474426, 2.299999952316284], [0.550000011920929, 0.3199999928474426, 1.0]], "materials": [{"name": "BlueBody", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.05448029190301895, 0.2345506101846695, 0.9046613574028015, 1.0]}]}], "modifiers": []}, {"name": "Camera", "type": "CAMERA", "parent": null, "location": [7.358891487121582, -6.925790786743164, 4.958309173583984], "scale": [1.0, 1.0, 1.0], "dimensions": [0.0, 0.0, 0.0], "animation": null, "constraints": []}, {"name": "Eye_L", "type": "MESH", "parent": null, "location": [-0.2199999988079071, -0.5199999809265137, 2.7799999713897705], "scale": [0.10000000149011612, 0.07000000029802322, 0.12999999523162842], "dimensions": [0.1999998837709427, 0.13999995589256287, 0.25999999046325684], "animation": null, "constraints": [], "vertices": 482, "bounds": [[-0.31999990344047546, -0.5899999141693115, 2.6500000953674316], [-0.31999990344047546, -0.5899999141693115, 2.9099998474121094], [-0.31999990344047546, -0.44999998807907104, 2.9099998474121094], [-0.31999990344047546, -0.44999998807907104, 2.6500000953674316], [-0.12000002712011337, -0.5899999141693115, 2.6500000953674316], [-0.12000002712011337, -0.5899999141693115, 2.9099998474121094], [-0.12000002712011337, -0.44999998807907104, 2.9099998474121094], [-0.12000002712011337, -0.44999998807907104, 2.6500000953674316]], "materials": [{"name": "Black_eye", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.005181516986340284, 0.009134059771895409, 0.020288560539484024, 1.0]}]}], "modifiers": []}, {"name": "Eye_R", "type": "MESH", "parent": null, "location": [0.2199999988079071, -0.5199999809265137, 2.7799999713897705], "scale": [0.10000000149011612, 0.07000000029802322, 0.12999999523162842], "dimensions": [0.1999998837709427, 0.13999995589256287, 0.25999999046325684], "animation": null, "constraints": [], "vertices": 482, "bounds": [[0.12000009417533875, -0.5899999141693115, 2.6500000953674316], [0.12000009417533875, -0.5899999141693115, 2.9099998474121094], [0.12000009417533875, -0.44999998807907104, 2.9099998474121094], [0.12000009417533875, -0.44999998807907104, 2.6500000953674316], [0.31999996304512024, -0.5899999141693115, 2.6500000953674316], [0.31999996304512024, -0.5899999141693115, 2.9099998474121094], [0.31999996304512024, -0.44999998807907104, 2.9099998474121094], [0.31999996304512024, -0.44999998807907104, 2.6500000953674316]], "materials": [{"name": "Black_eye.001", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.005181516986340284, 0.009134059771895409, 0.020288560539484024, 1.0]}]}], "modifiers": []}, {"name": "Foot_L", "type": "MESH", "parent": null, "location": [-0.30000001192092896, -0.11999999731779099, 0.11999999731779099], "scale": [0.2199999988079071, 0.3499999940395355, 0.11999999731779099], "dimensions": [0.4399999976158142, 0.699999988079071, 0.23999999463558197], "animation": null, "constraints": [], "vertices": 8, "bounds": [[-0.5199999809265137, -0.4699999988079071, 0.0], [-0.5199999809265137, -0.4699999988079071, 0.23999999463558197], [-0.5199999809265137, 0.22999998927116394, 0.23999999463558197], [-0.5199999809265137, 0.22999998927116394, 0.0], [-0.08000001311302185, -0.4699999988079071, 0.0], [-0.08000001311302185, -0.4699999988079071, 0.23999999463558197], [-0.08000001311302185, 0.22999998927116394, 0.23999999463558197], [-0.08000001311302185, 0.22999998927116394, 0.0]], "materials": [{"name": "feet", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.034339822828769684, 0.04518623277544975, 0.07227186858654022, 1.0]}]}], "modifiers": []}, {"name": "Foot_R", "type": "MESH", "parent": null, "location": [0.19999998807907104, -0.11999999731779099, 0.11999999731779099], "scale": [0.2199999988079071, 0.3499999940395355, 0.11999999731779099], "dimensions": [0.4399999976158142, 0.699999988079071, 0.23999999463558197], "animation": null, "constraints": [], "vertices": 8, "bounds": [[-0.02000001072883606, -0.4699999988079071, 0.0], [-0.02000001072883606, -0.4699999988079071, 0.23999999463558197], [-0.02000001072883606, 0.22999998927116394, 0.23999999463558197], [-0.02000001072883606, 0.22999998927116394, 0.0], [0.41999998688697815, -0.4699999988079071, 0.0], [0.41999998688697815, -0.4699999988079071, 0.23999999463558197], [0.41999998688697815, 0.22999998927116394, 0.23999999463558197], [0.41999998688697815, 0.22999998927116394, 0.0]], "materials": [{"name": "feet", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.034339822828769684, 0.04518623277544975, 0.07227186858654022, 1.0]}]}], "modifiers": []}, {"name": "Head", "type": "MESH", "parent": null, "location": [0.0, 0.0, 2.6500000953674316], "scale": [0.550000011920929, 0.550000011920929, 0.550000011920929], "dimensions": [1.0999993085861206, 1.0999996662139893, 1.100000023841858], "animation": null, "constraints": [], "vertices": 482, "bounds": [[-0.549999475479126, -0.5499996542930603, 2.1000001430511475], [-0.549999475479126, -0.5499996542930603, 3.200000047683716], [-0.549999475479126, 0.550000011920929, 3.200000047683716], [-0.549999475479126, 0.550000011920929, 2.1000001430511475], [0.5499998331069946, -0.5499996542930603, 2.1000001430511475], [0.5499998331069946, -0.5499996542930603, 3.200000047683716], [0.5499998331069946, 0.550000011920929, 3.200000047683716], [0.5499998331069946, 0.550000011920929, 2.1000001430511475]], "materials": [{"name": "headcolor", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.7156937718391418, 0.8549929261207581, 1.0, 1.0]}]}], "modifiers": []}, {"name": "Light", "type": "LIGHT", "parent": null, "location": [4.076245307922363, 1.0054539442062378, 5.903861999511719], "scale": [1.0, 1.0, 1.0], "dimensions": [0.0, 0.0, 0.0], "animation": null, "constraints": []}, {"name": "Mouth", "type": "MESH", "parent": null, "location": [0.0, -0.5299999713897705, 2.4800000190734863], "scale": [0.23000000417232513, 0.05999999865889549, 0.054999999701976776], "dimensions": [0.4599997401237488, 0.1199999526143074, 0.10999999940395355], "animation": null, "constraints": [], "vertices": 482, "bounds": [[-0.22999978065490723, -0.5899999141693115, 2.424999952316284], [-0.22999978065490723, -0.5899999141693115, 2.5350000858306885], [-0.22999978065490723, -0.4699999690055847, 2.5350000858306885], [-0.22999978065490723, -0.4699999690055847, 2.424999952316284], [0.22999992966651917, -0.5899999141693115, 2.424999952316284], [0.22999992966651917, -0.5899999141693115, 2.5350000858306885], [0.22999992966651917, -0.4699999690055847, 2.5350000858306885], [0.22999992966651917, -0.4699999690055847, 2.424999952316284]], "materials": [{"name": "Mouthcolor", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.8879232406616211, 0.10224173218011856, 0.17788845300674438, 1.0]}]}], "modifiers": []}, {"name": "Shin_L", "type": "MESH", "parent": null, "location": [-0.30000001192092896, 0.0, 0.38999998569488525], "scale": [0.18000000715255737, 0.23000000417232513, 0.30000001192092896], "dimensions": [0.35999980568885803, 0.45999982953071594, 0.6000000238418579], "animation": null, "constraints": [], "vertices": 482, "bounds": [[-0.479999840259552, -0.2299998551607132, 0.0899999737739563], [-0.479999840259552, -0.2299998551607132, 0.6899999976158142], [-0.479999840259552, 0.23000000417232513, 0.6899999976158142], [-0.479999840259552, 0.23000000417232513, 0.0899999737739563], [-0.12000006437301636, -0.2299998551607132, 0.0899999737739563], [-0.12000006437301636, -0.2299998551607132, 0.6899999976158142], [-0.12000006437301636, 0.23000000417232513, 0.6899999976158142], [-0.12000006437301636, 0.23000000417232513, 0.0899999737739563]], "materials": [{"name": "legcolor", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.017641959711909294, 0.08865560591220856, 0.3813261389732361, 1.0]}]}], "modifiers": []}, {"name": "Shin_R", "type": "MESH", "parent": null, "location": [0.30000001192092896, 0.0, 0.38999998569488525], "scale": [0.18000000715255737, 0.23000000417232513, 0.30000001192092896], "dimensions": [0.35999980568885803, 0.45999982953071594, 0.6000000238418579], "animation": null, "constraints": [], "vertices": 482, "bounds": [[0.12000018358230591, -0.2299998551607132, 0.0899999737739563], [0.12000018358230591, -0.2299998551607132, 0.6899999976158142], [0.12000018358230591, 0.23000000417232513, 0.6899999976158142], [0.12000018358230591, 0.23000000417232513, 0.0899999737739563], [0.47999995946884155, -0.2299998551607132, 0.0899999737739563], [0.47999995946884155, -0.2299998551607132, 0.6899999976158142], [0.47999995946884155, 0.23000000417232513, 0.6899999976158142], [0.47999995946884155, 0.23000000417232513, 0.0899999737739563]], "materials": [{"name": "legcolor", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.017641959711909294, 0.08865560591220856, 0.3813261389732361, 1.0]}]}], "modifiers": []}, {"name": "Thigh_L", "type": "MESH", "parent": null, "location": [-0.30000001192092896, 0.0, 0.8799999952316284], "scale": [0.25, 0.25, 0.4000000059604645], "dimensions": [0.4999997019767761, 0.4999998211860657, 0.800000011920929], "animation": null, "constraints": [], "vertices": 482, "bounds": [[-0.5499997735023499, -0.24999983608722687, 0.47999998927116394], [-0.5499997735023499, -0.24999983608722687, 1.2799999713897705], [-0.5499997735023499, 0.25, 1.2799999713897705], [-0.5499997735023499, 0.25, 0.47999998927116394], [-0.050000086426734924, -0.24999983608722687, 0.47999998927116394], [-0.050000086426734924, -0.24999983608722687, 1.2799999713897705], [-0.050000086426734924, 0.25, 1.2799999713897705], [-0.050000086426734924, 0.25, 0.47999998927116394]], "materials": [{"name": "legcolor", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.017641959711909294, 0.08865560591220856, 0.3813261389732361, 1.0]}]}], "modifiers": []}, {"name": "Thigh_R", "type": "MESH", "parent": null, "location": [0.30000001192092896, 0.0, 0.8799999952316284], "scale": [0.25, 0.25, 0.4000000059604645], "dimensions": [0.4999997019767761, 0.4999998211860657, 0.800000011920929], "animation": null, "constraints": [], "vertices": 482, "bounds": [[0.05000025033950806, -0.24999983608722687, 0.47999998927116394], [0.05000025033950806, -0.24999983608722687, 1.2799999713897705], [0.05000025033950806, 0.25, 1.2799999713897705], [0.05000025033950806, 0.25, 0.47999998927116394], [0.5499999523162842, -0.24999983608722687, 0.47999998927116394], [0.5499999523162842, -0.24999983608722687, 1.2799999713897705], [0.5499999523162842, 0.25, 1.2799999713897705], [0.5499999523162842, 0.25, 0.47999998927116394]], "materials": [{"name": "legcolor", "diffuse": [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0], "nodes": [{"name": "\u539f\u7406\u5316 BSDF", "type": "BSDF_PRINCIPLED", "base": [0.017641959711909294, 0.08865560591220856, 0.3813261389732361, 1.0]}]}], "modifiers": []}], "actions": []}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

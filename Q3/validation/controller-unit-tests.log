@@ -1,0 +1,25 @@
+Using C:\Users\asus\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe (v24.22.1)
+
+> assignment5-q3-ar-robot@1.0.0 test:unit
+> node --test tests/controller.test.js
+
+[XR] controller connected right handedness: right
+[XR] available components right [ 'a-button', 'b-button', 'xr-standard-trigger' ]
+[XR] controller connected left handedness: left
+[XR] available components left [ 'x-button' ]
+[XR] button pressed right a-button Next action
+[XR] button pressed right a-button Next action
+[XR] button pressed right xr-standard-trigger Next action (trigger)
+[XR] button pressed left x-button Previous action
+[XR] button pressed right b-button Exit AR
+[XR] controller disconnected right
+[XR] controller disconnected left
+✔ simulated XR observables route A/X/trigger/B once per press and remove listeners (43.0258ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 129.9779

@@ -1,0 +1,406 @@
+[
+  {
+    "file": "HW5_Q2c_completed.blend",
+    "face": "FaceParts",
+    "shape_key_datablock": "Key",
+    "active_face_action": null,
+    "nla_tracks": [
+      {
+        "name": "Happy",
+        "muted": true,
+        "strips": [
+          {
+            "action": "Happy",
+            "start": 1.0,
+            "end": 20.0,
+            "slot": "KEKey"
+          }
+        ]
+      },
+      {
+        "name": "Surprised",
+        "muted": true,
+        "strips": [
+          {
+            "action": "Surprised",
+            "start": 1.0,
+            "end": 20.0,
+            "slot": "KEKey"
+          }
+        ]
+      }
+    ],
+    "frame_range": [
+      1,
+      20
+    ],
+    "shape_geometry": {
+      "Happy": {
+        "vertices_changed": 1380,
+        "max_local_delta": 1.0636365645785613
+      },
+      "Surprised": {
+        "vertices_changed": 1380,
+        "max_local_delta": 0.8999999682108736
+      }
+    },
+    "actions": {
+      "Happy": [
+        {
+          "path": "key_blocks[\"Happy\"].value",
+          "keyframes": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "path": "key_blocks[\"Surprised\"].value",
+          "keyframes": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "Happy_activated_playback": [
+        {
+          "frame": 1,
+          "Happy": 0.0,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 5,
+          "Happy": 0.4170095920562744,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 10,
+          "Happy": 1.0,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 15,
+          "Happy": 0.49999991059303284,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 20,
+          "Happy": 0.0,
+          "Surprised": 0.0
+        }
+      ],
+      "Surprised": [
+        {
+          "path": "key_blocks[\"Happy\"].value",
+          "keyframes": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "path": "key_blocks[\"Surprised\"].value",
+          "keyframes": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "Surprised_activated_playback": [
+        {
+          "frame": 1,
+          "Happy": 0.0,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 5,
+          "Happy": 0.0,
+          "Surprised": 0.4170095920562744
+        },
+        {
+          "frame": 10,
+          "Happy": 0.0,
+          "Surprised": 1.0
+        },
+        {
+          "frame": 15,
+          "Happy": 0.0,
+          "Surprised": 0.49999991059303284
+        },
+        {
+          "frame": 20,
+          "Happy": 0.0,
+          "Surprised": 0.0
+        }
+      ]
+    },
+    "as_saved_playback": [
+      {
+        "frame": 1,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      },
+      {
+        "frame": 5,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      },
+      {
+        "frame": 10,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      },
+      {
+        "frame": 15,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      },
+      {
+        "frame": 20,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      }
+    ],
+    "active_rig_action": null
+  },
+  {
+    "file": "HW5_completed.blend",
+    "face": "FaceParts",
+    "shape_key_datablock": "Key",
+    "active_face_action": null,
+    "nla_tracks": [
+      {
+        "name": "Happy",
+        "muted": true,
+        "strips": [
+          {
+            "action": "Happy",
+            "start": 1.0,
+            "end": 20.0,
+            "slot": "KEKey"
+          }
+        ]
+      },
+      {
+        "name": "Surprised",
+        "muted": true,
+        "strips": [
+          {
+            "action": "Surprised",
+            "start": 1.0,
+            "end": 20.0,
+            "slot": "KEKey"
+          }
+        ]
+      }
+    ],
+    "frame_range": [
+      1,
+      49
+    ],
+    "shape_geometry": {
+      "Happy": {
+        "vertices_changed": 1380,
+        "max_local_delta": 1.0636365645785613
+      },
+      "Surprised": {
+        "vertices_changed": 1380,
+        "max_local_delta": 0.8999999682108736
+      }
+    },
+    "actions": {
+      "Happy": [
+        {
+          "path": "key_blocks[\"Happy\"].value",
+          "keyframes": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "path": "key_blocks[\"Surprised\"].value",
+          "keyframes": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "Happy_activated_playback": [
+        {
+          "frame": 1,
+          "Happy": 0.0,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 5,
+          "Happy": 0.4170095920562744,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 10,
+          "Happy": 1.0,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 15,
+          "Happy": 0.49999991059303284,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 20,
+          "Happy": 0.0,
+          "Surprised": 0.0
+        }
+      ],
+      "Surprised": [
+        {
+          "path": "key_blocks[\"Happy\"].value",
+          "keyframes": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "path": "key_blocks[\"Surprised\"].value",
+          "keyframes": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "Surprised_activated_playback": [
+        {
+          "frame": 1,
+          "Happy": 0.0,
+          "Surprised": 0.0
+        },
+        {
+          "frame": 5,
+          "Happy": 0.0,
+          "Surprised": 0.4170095920562744
+        },
+        {
+          "frame": 10,
+          "Happy": 0.0,
+          "Surprised": 1.0
+        },
+        {
+          "frame": 15,
+          "Happy": 0.0,
+          "Surprised": 0.49999991059303284
+        },
+        {
+          "frame": 20,
+          "Happy": 0.0,
+          "Surprised": 0.0
+        }
+      ]
+    },
+    "as_saved_playback": [
+      {
+        "frame": 1,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      },
+      {
+        "frame": 5,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      },
+      {
+        "frame": 10,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      },
+      {
+        "frame": 15,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      },
+      {
+        "frame": 20,
+        "Happy": 0.0,
+        "Surprised": 0.0
+      }
+    ],
+    "active_rig_action": "Walk"
+  }
+]

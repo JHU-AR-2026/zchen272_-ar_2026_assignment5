@@ -1,0 +1,9 @@
+*.blend -text -diff
+*.blend1 -text -diff
+*.glb -text -diff
+*.png -text -diff
+*.jpg -text -diff
+*.gif -text -diff
+*.mp4 -text -diff
+*.pdf -text -diff
+*.docx -text -diff

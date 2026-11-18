@@ -1,0 +1,18 @@
+{
+  "testKind": "SYNTHETIC API MOCK - NOT PHYSICAL AR",
+  "hardwareTested": false,
+  "helperCreated": true,
+  "requests": [
+    {
+      "mode": "immersive-ar",
+      "options": {
+        "optionalFeatures": [
+          "local-floor"
+        ]
+      }
+    }
+  ],
+  "clearAlpha": 0,
+  "floorRestored": true,
+  "mode": "Desktop preview"
+}

@@ -1,0 +1,37 @@
+00:00.547  blend            | Read blend: "F:\陈子璇\JHU\JHU上课\26fall\EN601.654(ar)\Assignment5\HW5.blend"
+00:09.187  render           | Saved: 'F:\陈子璇\JHU\JHU上课\26fall\EN601.654(ar)\Assignment5\Q2b\Q2b_colored_model.png'
+00:17.531  render           | Saved: 'F:\陈子璇\JHU\JHU上课\26fall\EN601.654(ar)\Assignment5\Q2c\happy.png'
+00:26.437  render           | Saved: 'F:\陈子璇\JHU\JHU上课\26fall\EN601.654(ar)\Assignment5\Q2c\surprised.png'
+INFO Draco is available, use library at F:\Blender\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at F:\Blender\blender.shared\bf_intern_meshopt_bridge.dll
+21:21:39 | INFO: Starting glTF 2.0 export
+21:21:39 | INFO: Extracting primitive: 球体.001
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 球体.002
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 立方体
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 球体.009
+21:21:39 | INFO: Primitives created: 3
+21:21:39 | INFO: Extracting primitive: 立方体.001
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 立方体.002
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 球体
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 球体.005
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 球体.006
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 球体.003
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Extracting primitive: 球体.004
+21:21:39 | INFO: Primitives created: 1
+21:21:39 | INFO: Finished glTF 2.0 export in 0.17238616943359375 s
+00:28.500  image.write      | ERROR OpenImageIO write failed: Could not open file "\\.thumbnails\large\blender_8372_c2b13eddf0a95677311ccdd32c4e76fb.png.png"
+
+信息: 已另存为 "HW5_Q2c_completed.blend"
+Q2C_CREATION_SUCCESS
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

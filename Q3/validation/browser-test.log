@@ -1,0 +1,10 @@
+
+Running 3 tests using 1 worker
+
+(node:22824) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\browser.spec.js:3:1 › real GLB animations, switching, desktop controls, and XR detection (3.7s)
+  ok 2 tests\browser.spec.js:77:1 › synthetic XR support initializes helper and requests AR only; rejected session recovers (1.2s)
+  ok 3 tests\browser.spec.js:106:1 › missing GLB displays an actionable loading error (962ms)
+
+  3 passed (7.2s)

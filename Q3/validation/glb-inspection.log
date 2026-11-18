@@ -1,0 +1,47 @@
+Using C:\Users\asus\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe (v24.22.1)
+
+> assignment5-q3-ar-robot@1.0.0 validate:glb
+> node scripts/inspect-glb.mjs
+
+{
+  "status": "PASS",
+  "sha256": "0f2ec6520ad287c63a8e5f271c29fa870fc5a8a7b9aab06346c0327e0cc01cc3",
+  "originalUnchanged": true,
+  "bytes": 1180184,
+  "skins": 1,
+  "materials": [
+    "Armcolor",
+    "BlueBody",
+    "Mouthcolor",
+    "Black_eye",
+    "Black_eye.001",
+    "feet",
+    "headcolor",
+    "legcolor"
+  ],
+  "animations": [
+    {
+      "name": "Walk",
+      "channels": 33,
+      "paths": [
+        "translation",
+        "rotation",
+        "scale"
+      ]
+    },
+    {
+      "name": "Happy",
+      "channels": 1,
+      "paths": [
+        "weights"
+      ]
+    },
+    {
+      "name": "Surprised",
+      "channels": 1,
+      "paths": [
+        "weights"
+      ]
+    }
+  ]
+}

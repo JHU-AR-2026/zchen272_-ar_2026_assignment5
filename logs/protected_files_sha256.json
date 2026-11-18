@@ -1,0 +1,37 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "A72F04A02AB5F3C5CECC508F0C3DD03881CED48C78BE1ED04F859C698E9E93CD",
+    "Path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\HW5.blend"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "B5AAE15596436652A0B92E41F4EFC3C1BE67EC57D288E71F5849B563CB39D2BD",
+    "Path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\HW5.blend1"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "09308BA7A814780B31193D3F0CB64E0EDFD080733D6D0E102CD23C49DBC219D3",
+    "Path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\Q2a\\Q2a_model.png"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "801755F34D9EE427CDD6993DAC84AAD83920D9447D4CAAD1C91DF3CA283DD17B",
+    "Path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\Q2a\\Q2a_robot.mtl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "C71D663BD3CB23C727FCA5BEFE8794F606E32BB17AF767A8938FEF40E76D8BD2",
+    "Path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\Q2a\\Q2a_robot.obj"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "F8907D8F6946853E31DFFE28C43BE5A0F3485A529B17AD1C226E7292F36A040B",
+    "Path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\Q2b\\Q2b_colored_robot.mtl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "FF27171BCCCDE47076ACB5CBF64C14133543936D5FC2EF6AAFF43C6BB26AFAD5",
+    "Path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\Q2b\\Q2b_colored_robot.obj"
+  }
+]

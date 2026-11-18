@@ -1,0 +1,54 @@
+{
+  "generatedAtUTC": "2026-11-16T06:18:33.104Z",
+  "desktop": "PASS - actual browser GLB playback, controls, production build and error handling",
+  "arImplementation": "IMPLEMENTED - real immersive-ar entry, transparent rendering, XR camera and button handlers; synthetic software tests pass",
+  "actualBrowserARSupport": "AR unsupported",
+  "physicalHeadset": "NOT TESTED",
+  "physicalControllerInput": "NOT TESTED",
+  "arDemoRecording": "NOT CREATED - genuine headset recording required; see Q3/demo/RECORDING.md",
+  "publishedOrUploaded": false,
+  "protectedFiles": [
+    {
+      "path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\HW5.blend",
+      "sha256": "a867118b796701934959d6ece473a8019663938097bbf5fbc1f87f0502695e85",
+      "unchanged": true
+    },
+    {
+      "path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\HW5.blend1",
+      "sha256": "a72f04a02ab5f3c5cecc508f0c3dd03881ced48c78be1ed04f859c698e9e93cd",
+      "unchanged": true
+    },
+    {
+      "path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\HW5_Q2c_completed.blend",
+      "sha256": "6770f81405ded9f0bbd3992232241835001f903ab25cc905687303e326cc2356",
+      "unchanged": true
+    },
+    {
+      "path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\HW5_completed.blend",
+      "sha256": "6254ebd92d8e7e493ba7f8bd89d4fef507ee8dc9793c68f2314d95e6cd187610",
+      "unchanged": true
+    },
+    {
+      "path": "F:\\陈子璇\\JHU\\JHU上课\\26fall\\EN601.654(ar)\\Assignment5\\Q2d\\final_robot.glb",
+      "sha256": "0f2ec6520ad287c63a8e5f271c29fa870fc5a8a7b9aab06346c0327e0cc01cc3",
+      "unchanged": true
+    }
+  ],
+  "browserTestStats": {
+    "startTime": "2026-11-16T06:17:38.177Z",
+    "duration": 6958.202,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "evidence": [
+    "animation-validation.json",
+    "glb-structure.json",
+    "browser-test-results.json",
+    "controller-unit-tests.log",
+    "xr-synthetic-validation.json",
+    "production-build.log",
+    "desktop-preview.png"
+  ]
+}

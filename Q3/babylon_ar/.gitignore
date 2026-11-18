@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+dist/
+.vite/
+.certs/
+.env
+.env.*
+!.env.example
+*.log
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
+

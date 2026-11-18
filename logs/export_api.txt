@@ -1,0 +1,117 @@
+rna_type: RNA type definition 
+filepath: Filepath used for exporting the file 
+check_existing: Check and warn on overwriting existing files True
+export_import_convert_lighting_mode: Optional backwards compatibility for non-standard render engines. Applies to lights [('SPEC', 'Physically-based glTF lighting units (cd, lx, nt)'), ('COMPAT', 'Non-physical, unitless lighting. Useful when exposure controls are not available'), ('RAW', 'Blender lighting strengths with no conversion')]
+gltf_export_id: Identifier of caller (in case of add-on calling this exporter). Can be useful in case of Extension added by other add-ons 
+export_use_gltfpack: Use gltfpack to simplify the mesh and/or compress its textures False
+export_gltfpack_tc: Convert all textures to KTX2 with BasisU supercompression True
+export_gltfpack_tq: Texture encoding quality 8
+export_gltfpack_si: Simplify meshes targeting triangle count ratio 1.0
+export_gltfpack_sa: Aggressively simplify to the target ratio disregarding quality False
+export_gltfpack_slb: Lock border vertices during simplification to avoid gaps on connected meshes False
+export_gltfpack_vp: Use N-bit quantization for positions 14
+export_gltfpack_vt: Use N-bit quantization for texture coordinates 12
+export_gltfpack_vn: Use N-bit quantization for normals and tangents 8
+export_gltfpack_vc: Use N-bit quantization for colors 8
+export_gltfpack_vpi: Type to use for vertex position attributes [('Integer', 'Use integer attributes for positions'), ('Normalized', 'Use normalized attributes for positions'), ('Floating-point', 'Use floating-point attributes for positions')]
+export_gltfpack_noq: Disable quantization; produces much larger glTF files with no extensions True
+export_gltfpack_kn: Restrict some optimization to keep named nodes and meshes attached to named nodes so that named nodes can be transformed externally False
+export_format: Output format. Binary is most efficient, but JSON may be easier to edit later []
+ui_tab: Export setting categories [('GENERAL', 'General settings'), ('MESHES', 'Mesh settings'), ('OBJECTS', 'Object settings'), ('ANIMATION', 'Animation settings')]
+export_copyright: Legal rights and conditions for the model 
+export_image_format: Output format for images. PNG is lossless and generally preferred, but JPEG might be preferable for web applications due to the smaller file size. Alternatively they can be omitted if they are not needed [('AUTO', 'Save PNGs as PNGs, JPEGs as JPEGs, WebPs as WebPs. For other formats, use PNG'), ('JPEG', 'Save images as JPEGs. (Images that need alpha are saved as PNGs though.) Be aware of a possible loss in quality'), ('WEBP', 'Save images as WebPs as main image (no fallback)'), ('NONE', "Don't export images")]
+export_image_add_compressed_images: Creates compressed textures (WebP or KTX2)for every texture. For already compressed textures, nothing happens False
+export_compressed_images_fallback: For all compressed textures (WebP or KTX2), create a PNG fallback texture False
+export_compressed_images_type: Choose the format for compressed textures fallback (WebP or KTX2 with BasisU supercompression) [('WEBP', 'Use WebP format for compressed textures'), ('KTX2', 'Use KTX2 format with BasisU supercompression for compressed textures')]
+export_use_ktx_compression: Enable Zstandard compression for (UASTC) non-color KTX2 textures False
+export_ktx_zstd_level: Set the Zstandard compression level for (UASTC) non-color KTX2 textures (1 is fastest/lowest ratio, 22 is slowest/highest ratio) 1
+export_texture_dir: Folder to place texture files in. Relative to the .gltf file 
+export_jpeg_quality: Quality of JPEG export 75
+export_image_quality: Quality of image export 75
+export_keep_originals: Keep original textures files if possible. WARNING: if you use more than one texture, where pbr standard requires only one, only one texture will be used. This can lead to unexpected results False
+export_texcoords: Export UVs (texture coordinates) with meshes True
+export_normals: Export vertex normals with meshes True
+export_gn_mesh: Export Geometry nodes instance meshes False
+export_meshopt_compression_enable: Compress mesh using Meshopt False
+export_meshopt_extension: Extension to use for meshopt compression [('EXT_meshopt_compression', 'Use EXT_meshopt_compression extension for mesh compression'), ('KHR_meshopt_compression', 'Use KHR_meshopt_compression extension for mesh compression')]
+export_draco_mesh_compression_enable: Compress mesh using Draco False
+export_draco_mesh_compression_level: Compression level (0 = most speed, 6 = most compression, higher values currently not supported) 6
+export_draco_position_quantization: Quantization bits for position values (0 = no quantization) 14
+export_draco_normal_quantization: Quantization bits for normal values (0 = no quantization) 10
+export_draco_texcoord_quantization: Quantization bits for texture coordinate values (0 = no quantization) 12
+export_draco_color_quantization: Quantization bits for color values (0 = no quantization) 10
+export_draco_generic_quantization: Quantization bits for generic values like weights or joints (0 = no quantization) 12
+export_tangents: Export vertex tangents with meshes False
+export_materials: Export materials [('EXPORT', 'Export all materials used by included objects'), ('PLACEHOLDER', 'Do not export materials, but write multiple primitive groups per mesh, keeping material slot information'), ('VIEWPORT', 'Export minimal materials as defined in Viewport display properties'), ('NONE', 'Do not export materials, and combine mesh primitive groups, losing material slot information')]
+export_unused_images: Export images not assigned to any material False
+export_unused_textures: Export image texture nodes not assigned to any material. This feature is not standard and needs an external extension to be included in the glTF file False
+export_vertex_color: How to export vertex color [('MATERIAL', 'Export vertex color when used by material'), ('ACTIVE', 'Export active vertex color'), ('NAME', 'Export vertex color with this name'), ('NONE', 'Do not export vertex color')]
+export_vertex_color_name: Name of vertex color to export Color
+export_all_vertex_colors: Export all vertex colors, even if not used by any material. If no Vertex Color is used in the mesh materials, a fake COLOR_0 will be created, in order to keep material unchanged True
+export_active_vertex_color_when_no_material: When there is no material on object, export active vertex color True
+export_attributes: Export Attributes (when starting with underscore) False
+use_mesh_edges: Export loose edges as lines, using the material from the first material slot False
+use_mesh_vertices: Export loose points as glTF points, using the material from the first material slot False
+export_pointclouds: Export point clouds True
+export_cameras: Export cameras False
+use_selection: Export selected objects only False
+use_visible: Export visible objects only False
+use_renderable: Export renderable objects only False
+use_active_collection_with_nested: Include active collection and nested collections True
+use_active_collection: Export objects in the active collection only False
+use_active_scene: Export active scene only False
+collection: Export only objects from this collection (and its children) 
+collection_center_mode: Scene origin of exported collection [('WORLD_ORIGIN', 'Export at world origin as scene origin'), ('CENTER_MASS', 'Export at Collection center of mass of root objects of the collection'), ('OBJECT_POSITION', 'Export at object position as scene origin'), ('INSTANCE_OFFSET', 'Export at collection Instance Offset as scene origin')]
+collection_center_object: Object to use as exported scene origin 
+export_extras: Export custom properties as glTF extras False
+export_yup: Export using glTF convention, +Y up True
+export_apply: Apply modifiers (excluding Armatures) to mesh objects -WARNING: prevents exporting shape keys False
+export_shared_accessors: Export Primitives using shared accessors for attributes False
+export_animations: Exports active actions and NLA tracks as glTF animations True
+export_frame_range: Clips animations to selected playback range False
+export_frame_step: How often to evaluate animated values (in frames) 1
+export_force_sampling: Apply sampling to all animations True
+export_sampling_interpolation_fallback: Interpolation fallback for sampled animations, when the property is not keyed [('LINEAR', 'Linear interpolation between keyframes'), ('STEP', 'No interpolation between keyframes')]
+export_pointer_animation: Export material, Light & Camera animation as Animation Pointer. Available only for baked animation mode 'NLA Tracks' and 'Scene' False
+export_animation_mode: Export Animation mode [('ACTIONS', 'Export actions (actives and on NLA tracks) as separate animations'), ('ACTIVE_ACTIONS', 'All the currently assigned actions become one glTF animation'), ('BROADCAST', 'Broadcast all compatible actions to all objects. Animated objects will get all actions compatible with them, others will get no animation at all'), ('NLA_TRACKS', 'Export individual NLA Tracks as separate animation'), ('SCENE', 'Export baked scene as a single animation')]
+export_nla_strips_merged_animation_name: Name of single glTF animation to be exported Animation
+export_def_bones: Export Deformation bones only False
+export_hierarchy_flatten_bones: Flatten Bone Hierarchy. Useful in case of non decomposable transformation matrix False
+export_hierarchy_flatten_objs: Flatten Object Hierarchy. Useful in case of non decomposable transformation matrix False
+export_armature_object_remove: Remove Armature object if possible. If Armature has multiple root bones, object will not be removed False
+export_leaf_bone: Append a final bone to the end of each chain to specify last bone length (use this when you intend to edit the armature from exported data) False
+export_optimize_animation_size: Reduce exported file size by removing duplicate keyframes True
+export_optimize_animation_keep_anim_armature: If all keyframes are identical in a rig, force keeping the minimal animation. When off, all possible channels for the bones will be exported, even if empty (minimal animation, 2 keyframes) True
+export_optimize_animation_keep_anim_object: If all keyframes are identical for object transformations, force keeping the minimal animation False
+export_optimize_disable_viewport: When exporting animations, disable viewport for other objects, for performance False
+export_negative_frame: Negative Frames are slid or cropped [('SLIDE', 'Slide animation to start at frame 0'), ('CROP', 'Keep only frames above frame 0')]
+export_anim_slide_to_zero: Set all glTF animation starting at 0.0s. Can be useful for looping animations False
+export_bake_animation: Force exporting animation on every object. Can be useful when using constraints or driver. Also useful when exporting only selection False
+export_merge_animation: Merge Animations [('NLA_TRACK', 'Merge by NLA Track Names'), ('ACTION', 'Merge by Actions'), ('NONE', 'Do Not Merge Animations')]
+export_anim_single_armature: Export all actions, bound to a single armature. WARNING: Option does not support exports including multiple armatures True
+export_reset_pose_bones: Reset pose bones between each action exported. This is needed when some bones are not keyed on some animations True
+export_current_frame: Export the scene in the current animation frame. When off, frame 0 is used as rest transformations for objects False
+export_rest_position_armature: Export armatures using rest position as joints' rest pose. When off, current frame pose is used as rest pose True
+export_anim_scene_split_object: Export Scene as seen in Viewport, But split animation by Object True
+export_skins: Export skinning (armature) data True
+export_influence_nb: Choose how many Bone influences to export 4
+export_all_influences: Allow export of all joint vertex influences. Models may appear incorrectly in many viewers False
+export_morph: Export shape keys (morph targets) True
+export_morph_normal: Export vertex normals with shape keys (morph targets) True
+export_morph_tangent: Export vertex tangents with shape keys (morph targets) False
+export_morph_animation: Export shape keys animations (morph targets) True
+export_morph_reset_sk_data: Reset shape keys between each action exported. This is needed when some SK channels are not keyed on some animations True
+export_lights: Export directional, point, and spot lights. Uses "KHR_lights_punctual" glTF extension False
+export_try_sparse_sk: Try using Sparse Accessor if it saves space True
+export_try_omit_sparse_sk: Omitting Sparse Accessor if data is empty False
+export_gpu_instances: Export using EXT_mesh_gpu_instancing. Limited to children of a given Empty. Multiple materials might be omitted False
+export_action_filter: Filter Actions to be exported False
+export_convert_animation_pointer: Export TRS and weights as Animation Pointer. Using KHR_animation_pointer extension False
+export_nla_strips: When on, multiple actions become part of the same glTF animation if they're pushed onto NLA tracks with the same name. When off, all the currently assigned actions become one glTF animation True
+export_original_specular: Export original glTF PBR Specular, instead of Blender Principled Shader Specular False
+will_save_settings: Store glTF export settings in the Blender project False
+export_hierarchy_full_collections: Export full hierarchy, including intermediate collections False
+export_extra_animations: Export additional animations.
+This feature is not standard and needs an external extension to be included in the glTF file False
+export_loglevel: Log Level -1
+filter_glob:  *.glb

@@ -1,0 +1,4 @@
+validation/browser-artifacts/
+validation/*-server.log
+demo/*.tmp
+demo/*.part

@@ -1,0 +1,12 @@
+
+added 21 packages, and audited 22 packages in 20s
+
+8 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm notice 
+npm notice New major version of npm available! 9.7.2 -> 12.2.2
+npm notice Changelog: <https://github.com/npm/cli/releases/tag/v12.2.2>
+npm notice Run `npm install -g npm@12.2.2` to update!
+npm notice 

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111923" />
+    <title>Assignment 5 — Q3 AR Robot Animation</title>
+  </head>
+  <body>
+    <main>
+      <header><div><p class="eyebrow">JOHNS HOPKINS · EN.601.654</p><h1>Assignment 5 — Q3 AR Robot Animation</h1><p class="subtitle">One robot. Three imported animations. Desktop preview and WebXR AR.</p></div><span class="badge" id="mode">Desktop preview</span></header>
+      <div class="workspace">
+        <section class="viewer" aria-label="Interactive robot viewer">
+          <canvas id="renderCanvas" aria-label="3D robot. Drag to orbit and scroll to zoom." tabindex="0"></canvas>
+          <div class="viewer-label"><span class="dot"></span> ORIGINAL GLB <span class="separator">/</span> <span id="viewer-action">Neutral</span></div>
+          <div class="viewer-hint">Drag to orbit · Scroll to zoom</div>
+          <div id="error" role="alert" hidden></div>
+        </section>
+        <aside>
+          <section class="panel action-panel"><p class="eyebrow">ANIMATION CONTROL</p><div class="state-line"><h2 id="current-action" aria-live="polite">Neutral</h2><span id="play-state">Ready</span></div>
+            <div class="actions"><button data-action="Happy" disabled><span>Happy</span><kbd>1</kbd></button><button data-action="Surprised" disabled><span>Surprised</span><kbd>2</kbd></button><button data-action="Walk" disabled><span>Walk</span><kbd>3</kbd></button><button data-action="Neutral" disabled><span>Neutral</span><kbd>0</kbd></button></div>
+            <div class="secondary-controls"><button id="previous" disabled>← Previous <kbd>P</kbd></button><button id="next" disabled>Next → <kbd>N</kbd></button></div><button id="stop" class="text-button" disabled>Stop playback <kbd>Space</kbd></button>
+          </section>
+          <section class="panel"><p class="eyebrow">AUGMENTED REALITY</p><button id="enter-ar" class="primary" disabled>Enter AR</button><p id="ar-message" class="muted">Checking immersive AR support…</p><div class="mapping"><span>Right A / trigger</span><strong>Next action</strong><span>Left X</span><strong>Previous action</strong><span>Right B</span><strong>Exit AR</strong></div><p class="muted small">AR uses passthrough on supported devices. Preview controls use the same imported animation groups.</p></section>
+          <section class="panel status"><p class="eyebrow">LIVE DIAGNOSTICS</p><dl><dt>Model</dt><dd id="model-status">Loading…</dd><dt>Animation groups</dt><dd id="group-count">—</dd><dt>WebXR immersive-ar</dt><dd id="xr-status">Checking…</dd><dt>Controllers</dt><dd id="controller-status">None connected</dd></dl></section>
+        </aside>
+      </div>
+      <footer><span>Neutral → Happy → Surprised → Walk → Neutral</span><span>Physical AR and controller operation require a compatible headset.</span></footer>
+    </main>
+    <button id="exit-ar" hidden>Exit AR</button>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

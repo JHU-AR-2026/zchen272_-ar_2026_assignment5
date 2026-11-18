@@ -1,0 +1,19 @@
+# Installed dependencies and reproducible build/cache files
+**/node_modules/
+**/.npm-cache/
+**/.vite/
+**/dist/
+**/__pycache__/
+*.py[cod]
+**/.thumbnails/
+
+# Local secrets, certificates and machine metadata
+.env
+.env.*
+!.env.example
+**/.certs/
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+Desktop.ini

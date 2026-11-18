@@ -1,0 +1,10 @@
+PASS: GLB header and binary length verified.
+PASS: exactly 3 clips: Happy, Surprised, Walk
+PASS: imported into clean Blender factory scene; real evaluated mesh vertices measured at frames 1,5,10,15,20.
+PASS: independent morph channels; peaks reach 1 and return to neutral with <1e-5 world error.
+PASS: Walk skeletal rotation and translation sampled at 9 frames.
+PASS: arms, thighs, shins and feet move relative to torso; forward translation exceeds 1 unit.
+PASS: face stays attached to head; original material base colors verified.
+IK is baked to bone transforms; exported playback does not require IK evaluation.
+Detailed measurements: validation_metrics.json
+Screen recording is still a separate assignment requirement. The rendered demo is not a screen capture.

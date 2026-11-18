@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import assert from 'node:assert/strict';
+const source = fs.readFileSync('../../Q2d/final_robot.glb');
+const copy = fs.readFileSync('public/models/final_robot.glb');
+assert(source.equals(copy), 'Web asset must match original GLB byte-for-byte');
+assert.equal(copy.readUInt32LE(0), 0x46546c67); assert.equal(copy.readUInt32LE(4), 2); assert.equal(copy.readUInt32LE(8), copy.length);
+const gltf = JSON.parse(copy.subarray(20, 20 + copy.readUInt32LE(12)).toString());
+assert.deepEqual(gltf.animations.map(a => a.name).sort(), ['Happy', 'Surprised', 'Walk']);
+const report = { status: 'PASS', sha256: crypto.createHash('sha256').update(copy).digest('hex'), originalUnchanged: true, bytes: copy.length, skins: gltf.skins.length, materials: gltf.materials.map(m => m.name), animations: gltf.animations.map(a => ({ name: a.name, channels: a.channels.length, paths: [...new Set(a.channels.map(c => c.target.path))] })) };
+for (const a of report.animations) assert(a.name === 'Walk' ? a.paths.includes('translation') && a.paths.includes('rotation') : a.paths.includes('weights'));
+fs.mkdirSync('../validation', { recursive: true }); fs.writeFileSync('../validation/glb-structure.json', JSON.stringify(report, null, 2)); console.log(JSON.stringify(report, null, 2));

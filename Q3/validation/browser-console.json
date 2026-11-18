@@ -1,0 +1,302 @@
+[
+  {
+    "type": "log",
+    "text": "BJS - [22:17:40]: Babylon.js v9.36.0 - WebGL2 - Parallel shader compilation"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+    "type": "table",
+    "text": "[Object, Object, Object]"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Q3] ready {groups: Array(3), skeletons: 1, morphManagers: 3, materials: Array(13), secureContext: true}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Happy {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Surprised {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Walk {loop: true, targets: 33}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Happy {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Walk {loop: true, targets: 33}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Surprised {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Happy {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Surprised {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Walk {loop: true, targets: 33}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Happy {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Surprised {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Surprised"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Walk {loop: true, targets: 33}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Happy {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Walk {loop: true, targets: 33}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Happy {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Walk {loop: true, targets: 33}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] stopped Walk"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] started Happy {loop: false, targets: 6}"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] completed Happy"
+  },
+  {
+    "type": "info",
+    "text": "[Animation] selected Neutral"
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "groups": [
+    {
+      "name": "Walk",
+      "targets": 33
+    },
+    {
+      "name": "Happy",
+      "targets": 6
+    },
+    {
+      "name": "Surprised",
+      "targets": 6
+    }
+  ],
+  "skeletons": 1,
+  "morphManagers": 3,
+  "materials": [
+    {
+      "mesh": "Arm_L",
+      "material": "Armcolor"
+    },
+    {
+      "mesh": "Arm_R",
+      "material": "Armcolor"
+    },
+    {
+      "mesh": "Body",
+      "material": "BlueBody"
+    },
+    {
+      "mesh": "FaceParts_primitive0",
+      "material": "Mouthcolor"
+    },
+    {
+      "mesh": "FaceParts_primitive1",
+      "material": "Black_eye"
+    },
+    {
+      "mesh": "FaceParts_primitive2",
+      "material": "Black_eye.001"
+    },
+    {
+      "mesh": "Foot_L",
+      "material": "feet"
+    },
+    {
+      "mesh": "Foot_R",
+      "material": "feet"
+    },
+    {
+      "mesh": "Head",
+      "material": "headcolor"
+    },
+    {
+      "mesh": "Shin_L",
+      "material": "legcolor"
+    },
+    {
+      "mesh": "Shin_R",
+      "material": "legcolor"
+    },
+    {
+      "mesh": "Thigh_L",
+      "material": "legcolor"
+    },
+    {
+      "mesh": "Thigh_R",
+      "material": "legcolor"
+    }
+  ],
+  "secureContext": true,
+  "xrStatus": "AR unsupported",
+  "hardwareTested": false,
+  "facial": {
+    "Happy": {
+      "peak": [
+        {
+          "name": "Happy",
+          "influence": 0.9819507685630966
+        },
+        {
+          "name": "Surprised",
+          "influence": 0
+        },
+        {
+          "name": "Happy",
+          "influence": 0.9819507685630966
+        },
+        {
+          "name": "Surprised",
+          "influence": 0
+        },
+        {
+          "name": "Happy",
+          "influence": 0.9819507685630966
+        },
+        {
+          "name": "Surprised",
+          "influence": 0
+        }
+      ],
+      "targets": 6
+    },
+    "Surprised": {
+      "peak": [
+        {
+          "name": "Happy",
+          "influence": 0
+        },
+        {
+          "name": "Surprised",
+          "influence": 0.9819507685630966
+        },
+        {
+          "name": "Happy",
+          "influence": 0
+        },
+        {
+          "name": "Surprised",
+          "influence": 0.9819507685630966
+        },
+        {
+          "name": "Happy",
+          "influence": 0
+        },
+        {
+          "name": "Surprised",
+          "influence": 0.9819507685630966
+        }
+      ],
+      "targets": 6
+    }
+  },
+  "walk": {
+    "rootLocalTranslation": [
+      0,
+      0,
+      1.2000000476837158
+    ],
+    "movingRotations": [
+      "Thigh_L",
+      "Shin_L",
+      "Foot_L",
+      "Thigh_R",
+      "Shin_R",
+      "Foot_R",
+      "Arm_L",
+      "Arm_R"
+    ],
+    "neutralReset": true,
+    "placementPreserved": true
+  },
+  "clearAlpha": 0,
+  "browser": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/129.0.0.0 Safari/537.36",
+    "secureContext": true,
+    "hasWebXR": true,
+    "xrStatus": "AR unsupported"
+  },
+  "desktopButtons": "PASS",
+  "keyboard": "PASS",
+  "javascriptErrors": []
+}

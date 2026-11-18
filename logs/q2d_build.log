@@ -1,0 +1,61 @@
+00:00.672  blend            | Read blend: "F:\陈子璇\JHU\JHU上课\26fall\EN601.654(ar)\Assignment5\HW5_Q2c_completed.blend"
+00:00.844  image.write      | ERROR OpenImageIO write failed: Could not open file "\Ƴ\.thumbnails\large\blender_22424_56a5c8df062b97c9bcbc80f4d41641ba.png.png"
+00:10.703  render           | Saved: 'F:\陈子璇\JHU\JHU上课\26fall\EN601.654(ar)\Assignment5\Q2d\walking.png'
+信息: 已另存为 "HW5_IK_authoring.blend"
+INFO Draco is available, use library at F:\Blender\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at F:\Blender\blender.shared\bf_intern_meshopt_bridge.dll
+21:24:23 | INFO: Starting glTF 2.0 export
+21:24:23 | INFO: Extracting primitive: 球体.001
+21:24:23 | INFO: Primitives created: 1
+21:24:23 | INFO: Extracting primitive: 球体.002
+21:24:23 | INFO: Primitives created: 1
+21:24:23 | INFO: Extracting primitive: 立方体
+21:24:23 | INFO: Primitives created: 1
+21:24:23 | INFO: Extracting primitive: 球体.009
+21:24:23 | INFO: Primitives created: 3
+21:24:23 | INFO: Extracting primitive: 立方体.001
+21:24:23 | INFO: Primitives created: 1
+21:24:23 | INFO: Extracting primitive: 立方体.002
+21:24:23 | INFO: Primitives created: 1
+21:24:23 | INFO: Extracting primitive: 球体
+21:24:23 | INFO: Primitives created: 1
+21:24:24 | INFO: Extracting primitive: 球体.005
+21:24:24 | INFO: Primitives created: 1
+21:24:24 | INFO: Extracting primitive: 球体.006
+21:24:24 | INFO: Primitives created: 1
+21:24:24 | INFO: Extracting primitive: 球体.003
+21:24:24 | INFO: Primitives created: 1
+21:24:24 | INFO: Extracting primitive: 球体.004
+21:24:24 | INFO: Primitives created: 1
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | WARNING: Baking animation because of unsupported constraints acting on the bone
+21:24:24 | INFO: Finished glTF 2.0 export in 0.3006112575531006 s
+00:11.828  image.write      | ERROR OpenImageIO write failed: Could not open file "\Ƴ\.thumbnails\large\blender_22424_a6eb2bde64f169448bae23dcec6b2cd8.png.png"
+
+信息: 已另存为 "HW5_completed.blend"
+Q2D_BUILD_SUCCESS
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

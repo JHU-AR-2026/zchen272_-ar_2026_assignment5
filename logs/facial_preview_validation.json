@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "preview": "F:\\\u9648\u5b50\u7487\\JHU\\JHU\u4e0a\u8bfe\\26fall\\EN601.654(ar)\\Assignment5\\HW5_Q2c_playback_preview.blend",
+  "originals_unchanged": true,
+  "timeline_samples": [
+    {
+      "frame": 1,
+      "Happy": 0.0,
+      "Surprised": 0.0
+    },
+    {
+      "frame": 10,
+      "Happy": 1.0,
+      "Surprised": 0.0
+    },
+    {
+      "frame": 20,
+      "Happy": 0.0,
+      "Surprised": 0.0
+    },
+    {
+      "frame": 30,
+      "Happy": 0.0,
+      "Surprised": 0.0
+    },
+    {
+      "frame": 31,
+      "Happy": 0.0,
+      "Surprised": 0.0
+    },
+    {
+      "frame": 40,
+      "Happy": 0.0,
+      "Surprised": 1.0
+    },
+    {
+      "frame": 50,
+      "Happy": 0.0,
+      "Surprised": 0.0
+    },
+    {
+      "frame": 60,
+      "Happy": 0.0,
+      "Surprised": 0.0
+    }
+  ],
+  "note": "Preview copy only. Original Q2c/Q2d projects, GLB exports and Q3 assets were not modified."
+}
